@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kagan KARAKUS — Portfolio BTS SIO SISR</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>Kagan KARAKUS</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#parcours">Parcours</a>
+        <a href="#realisations">Comptes Rendus &amp; Projets</a>
+        <a href="veille.html">Veille technologique</a>
+        <a href="synthese.html">Tableau de synthèse</a>
+        <a href="cv.html">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">BTS SIO — Option SISR • Infrastructure, Systèmes &amp; Réseaux</div>
+        <h1>Administration Systèmes, Déploiement Réseau &amp; Cybersécurité</h1>
+        <p class="hero-sub">
+          Étudiant en BTS SIO SISR au campus MEWO (Metz) et alternant technicien réseau au sein du
+          <strong>Ministère des Armées (CND — Centre d'Appui au Numérique de Strasbourg)</strong>.
+          Retrouvez l'ensemble de mes comptes rendus techniques, architectures réseau et travaux pratiques.
+        </p>
+        <div class="hero-meta">
+          <span class="meta-pill">Alternance : CAN Strasbourg (Ministère des Armées)</span>
+          <span class="meta-pill">Formation : MEWO Metz</span>
+          <span class="meta-pill">Mobilité : Grand Est (Metz / Strasbourg)</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#realisations" class="btn btn-primary">Consulter les <span id="doc-count">20</span> dossiers techniques</a>
+          <a href="docs/KARAKUS-Kagan_Rapport-Alternance.pdf" target="_blank" rel="noopener" class="btn btn-outline">
+            Lire le rapport d'alternance
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="parcours">
+      <div class="container">
+        <div class="section-header">
+          <h2>Parcours &amp; Environnement Technique</h2>
+          <p class="section-desc">Une approche terrain orientée déploiement d'infrastructures, sécurisation des flux et administration Linux/Windows.</p>
+        </div>
+        <div class="grid-2">
+          <div class="info-box">
+            <span class="period">2025 — 2027 • Alternance</span>
+            <h3>Technicien Réseau &amp; Infrastructure — Ministère des Armées</h3>
+            <p>
+              Centre d'Appui au Numérique (CAN) de Strasbourg / CND : préparation et configuration de commutateurs
+              en atelier (Cisco, Allied Telesis, HPE), déploiements sur sites militaires, cartographie réseau et traitement de tickets.
+            </p>
+          </div>
+          <div class="info-box">
+            <span class="period">2025 — 2027 • Formation</span>
+            <h3>BTS SIO — Option SISR (MEWO, Metz)</h3>
+            <p>
+              Conception d'architectures VLAN/routage, pare-feu (OPNsense, pfSense), administration Windows Server
+              (Active Directory, AGDLP, DNS) et Linux (Debian/Ubuntu, Nginx, Apache, Samba, TrueNAS, Veeam).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="realisations">
+      <div class="container">
+        <div class="section-header">
+          <h2>Comptes Rendus &amp; Travaux Pratiques</h2>
+          <p class="section-desc">Filtrez par domaine ou recherchez une technologie pour ouvrir ou télécharger chaque rapport PDF.</p>
+        </div>
+
+        <div class="controls">
+          <div class="filter-group" id="filters">
+            <button type="button" class="filter-btn active" data-cat="all">Tous <span class="count">(20)</span></button>
+            <button type="button" class="filter-btn" data-cat="reseau">Réseau &amp; Sécurité <span class="count">(6)</span></button>
+            <button type="button" class="filter-btn" data-cat="systeme">Systèmes &amp; Stockage <span class="count">(7)</span></button>
+            <button type="button" class="filter-btn" data-cat="windows">Windows &amp; AD <span class="count">(4)</span></button>
+            <button type="button" class="filter-btn" data-cat="projet">Alternance &amp; Projets <span class="count">(3)</span></button>
+          </div>
+          <input type="search" id="search" class="search-input" placeholder="Rechercher (ex: VLAN, TrueNAS, TLS, Veeam...)">
+        </div>
+
+        <div class="docs-grid" id="grid"></div>
+        <div class="empty-state" id="empty">Aucun compte rendu ne correspond à votre recherche.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-inner">
+      <div><strong>Kagan KARAKUS</strong> — Portfolio BTS SIO SISR</div>
+      <div>Metz / Strasbourg • Grand Est · <a href="mentions-legales.html" class="footer-link">Mentions légales</a></div>
+    </div>
+  </footer>
+
+  <script src="js/docs-data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

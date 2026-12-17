@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tableau de synthèse — Kagan KARAKUS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span class="brand-dot"></span>
+        <span>Kagan KARAKUS</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html#parcours">Parcours</a>
+        <a href="index.html#realisations">Comptes Rendus &amp; Projets</a>
+        <a href="veille.html">Veille technologique</a>
+        <a href="synthese.html" class="active">Tableau de synthèse</a>
+        <a href="cv.html">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">Tableau de synthèse • Bloc 1 du BTS SIO</div>
+        <h1>Réalisations &amp; Compétences</h1>
+        <p class="hero-sub">
+          Correspondance entre chaque réalisation professionnelle et les six compétences du bloc 1
+          « Support et mise à disposition de services informatiques ». Chaque ligne renvoie au compte rendu PDF.
+        </p>
+      </div>
+    </section>
+
+    <section id="competences">
+      <div class="container">
+        <div class="section-header">
+          <h2>Les six compétences du bloc 1</h2>
+          <p class="section-desc">Les colonnes C1 à C6 du tableau correspondent à ces compétences.</p>
+        </div>
+        <ol class="comp-legend" id="comp-legend"></ol>
+      </div>
+    </section>
+
+    <section id="tableau">
+      <div class="container">
+        <div class="section-header">
+          <h2>Tableau de synthèse</h2>
+          <p class="section-desc">Une coche indique que la compétence est mobilisée dans la réalisation. La dernière ligne totalise les réalisations par compétence.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="synth-table" id="synth-table"></table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-inner">
+      <div><strong>Kagan KARAKUS</strong> — Portfolio BTS SIO SISR</div>
+      <div>Metz / Strasbourg • Grand Est · <a href="mentions-legales.html" class="footer-link">Mentions légales</a></div>
+    </div>
+  </footer>
+
+  <script src="js/docs-data.js"></script>
+  <script src="js/synthese.js"></script>
+</body>
+</html>
